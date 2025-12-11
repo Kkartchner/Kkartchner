@@ -1,1 +1,1 @@
-Hi, my name is Kyle Kartchner and I am currently a student at BYU. I have been coding for over 3 years. I am going on a mission for The Church of Jesus Christ of Latter Day Saints and then plan on graduating in May 2030
+I have experience with Java, Python, and some C#. Additionally, I have spent some time creating games in Unity and Godot. After leaving for a two year mission for The Church of Jesus Christ of Latter Day Saint in May 2026, I plan on graduating April 2030 with a degree in Machine Learning and a Math Minor.
